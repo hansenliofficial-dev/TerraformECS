@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VW Golf GTI</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Segoe UI', Arial, sans-serif; color: #fff; background: #0a0a0a; }
+    header {
+      min-height: 100vh;
+      background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      text-align: center; padding: 2rem;
+    }
+    header h1 { font-size: 4rem; font-weight: 800; letter-spacing: -2px; }
+    header h1 span { color: #e94560; }
+    header p { font-size: 1.3rem; margin-top: 1rem; color: #aaa; max-width: 600px; }
+    .badge { display: inline-block; margin-top: 2rem; padding: .6rem 2rem; border: 2px solid #e94560; border-radius: 50px; font-weight: 600; letter-spacing: 1px; color: #e94560; }
+    .specs { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 2rem; padding: 4rem 2rem; max-width: 1000px; margin: 0 auto; }
+    .spec-card { background: #141414; border-radius: 12px; padding: 2rem; text-align: center; border: 1px solid #222; }
+    .spec-card h3 { color: #e94560; font-size: 2.2rem; }
+    .spec-card p { color: #888; margin-top: .5rem; }
+    section.history { padding: 4rem 2rem; max-width: 800px; margin: 0 auto; }
+    section.history h2 { font-size: 2rem; margin-bottom: 1rem; border-left: 4px solid #e94560; padding-left: 1rem; }
+    section.history p { color: #aaa; line-height: 1.8; }
+    footer { text-align: center; padding: 2rem; color: #444; font-size: .85rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Golf <span>GTI</span></h1>
+    <p>The iconic hot hatch that started it all. Over 45 years of driving excitement, from the Mk1 to the Mk8.</p>
+    <div class="badge">SINCE 1976</div>
+  </header>
+
+  <section class="specs">
+    <div class="spec-card"><h3>241 HP</h3><p>Turbocharged 2.0L Engine</p></div>
+    <div class="spec-card"><h3>273 lb-ft</h3><p>Peak Torque</p></div>
+    <div class="spec-card"><h3>5.9s</h3><p>0–60 mph</p></div>
+    <div class="spec-card"><h3>155 mph</h3><p>Top Speed (limited)</p></div>
+  </section>
+
+  <section class="history">
+    <h2>A Legend Born on the Track</h2>
+    <p>
+      What began in 1976 as a sporty version of the humble Volkswagen Golf quickly became the
+      benchmark for every hot hatchback that followed. The GTI badge represents a philosophy:
+      accessible performance, everyday usability, and a connection between driver and road that
+      few cars can match. Eight generations later, the red stripe on the grille still turns heads
+      and the plaid seats still put a smile on every driver's face.
+    </p>
+  </section>
+
+  <footer>&copy; 2026 Golf GTI Enthusiasts</footer>
+</body>
+</html>

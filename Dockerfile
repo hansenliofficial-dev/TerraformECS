@@ -4,8 +4,8 @@ FROM public.ecr.aws/amazonlinux/amazonlinux:latest
 RUN yum update -y && \
  yum install -y httpd
 
-# Write hello world message
-RUN echo 'Hello World!' > /var/www/html/index.html
+# Copy landing page
+COPY index.html /var/www/html/index.html
 
 # Configure Apache
 RUN echo 'mkdir -p /var/run/httpd' >> /root/run_apache.sh && \
